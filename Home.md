@@ -18,7 +18,6 @@ Right click to teleport to a random player on the entire map
 Right click a player to see their inventory, armor, health, hunger and effects
 
 ## Planned Features
-### Screen Share (Freeze)
 **/halt [player] [reason]** - Stop a player from moving, using commands and typing in chat
 
 **/report [player] [reason]** - Report a player for doing inappropriate things, 30 min cooldown
